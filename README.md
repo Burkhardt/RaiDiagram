@@ -1,11 +1,10 @@
 # RaiDiagram
 
-## 4.7.5
+## 4.7.6
 
-Edge stereotypes are first-class in `.raid`, PlantUML import and export, and
-hydratable SVG.
+Coordinated 4.7.6 release; public behavior is aligned with the synchronized platform.
 
-Latest release notes: [RaiDiagram 4.7.5 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v4.x/RaiDiagram_RELEASE_NOTES_4.x.md#475).
+Latest release notes: [RaiDiagram 4.7.6 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v4.x/RaiDiagram_RELEASE_NOTES_4.x.md#476).
 
 ## Previous Versions
 
@@ -16,13 +15,13 @@ For release notes and changelogs of earlier releases, see the [RaiDiagram 4.x Re
 ### .NET CLI
 
 ```bash
-dotnet add package RaiDiagram --version 4.7.5
+dotnet add package RaiDiagram --version 4.7.6
 ```
 
 ### PackageReference
 
 ```xml
-<PackageReference Include="RaiDiagram" Version="4.7.5" />
+<PackageReference Include="RaiDiagram" Version="4.7.6" />
 ```
 
 RaiDiagram is RAIkeep's domain-neutral diagram package. Its `.raid` files are agent-readable JSON5 manifests that keep semantic projection, model references, and presentation intent separate from application domain models.
