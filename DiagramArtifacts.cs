@@ -116,14 +116,7 @@ public sealed class DiagramArtifactSet
 	public string ItemId { get; }
 	public int ItemNumber { get; }
 	public string NameExt { get; }
-	public string DiagramId
-	{
-		get
-		{
-			var stem = ItemNumber == ItemTreeTextFile.NoItemNumber ? ItemId : $"{ItemId}_{ItemNumber:D3}";
-			return string.IsNullOrEmpty(NameExt) ? stem : $"{stem}_{NameExt}";
-		}
-	}
+	public string DiagramId => ItemTreeTextFile.ComposeStem(ItemId, ItemNumber, NameExt);
 	public PathConventionType Convention { get; }
 	public RaidFile RaidManifest { get; }
 	public PumlSourceFile PlantUmlSource { get; }

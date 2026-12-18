@@ -35,7 +35,8 @@ public static class RaidJson5
 			using var textReader = new StringReader(normalizedJson);
 			using var jsonReader = new JsonTextReader(textReader)
 			{
-				DateParseHandling = DateParseHandling.None
+				DateParseHandling = DateParseHandling.None,
+				FloatParseHandling = FloatParseHandling.Decimal
 			};
 			var token = JToken.Load(jsonReader, new JsonLoadSettings
 			{
