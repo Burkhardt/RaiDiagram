@@ -1,10 +1,10 @@
 # RaiDiagram
 
-## 5.1.3
+## 5.2.0
 
-Coordinated 5.1.3 release; public behavior is aligned with the synchronized platform.
+Coordinated 5.2.0 release; public behavior is aligned with the synchronized platform.
 
-Latest release notes: [RaiDiagram 5.1.3 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v5.x/RaiDiagram_RELEASE_NOTES_5.x.md#513).
+Latest release notes: [RaiDiagram 5.2.0 release notes](https://github.com/Burkhardt/RAIkeep/blob/main/doc/releases/v5.x/RaiDiagram_RELEASE_NOTES_5.x.md#520).
 
 ## Previous Versions
 
@@ -15,13 +15,13 @@ For release notes and changelogs of earlier releases, see the [RaiDiagram 4.x Re
 ### .NET CLI
 
 ```bash
-dotnet add package RaiDiagram --version 5.1.3
+dotnet add package RaiDiagram --version 5.2.0
 ```
 
 ### PackageReference
 
 ```xml
-<PackageReference Include="RaiDiagram" Version="5.1.3" />
+<PackageReference Include="RaiDiagram" Version="5.2.0" />
 ```
 
 RaiDiagram is RAIkeep's domain-neutral diagram package. Its `.raid` files are agent-readable JSON5 manifests that keep semantic projection, model references, and presentation intent separate from application domain models.
